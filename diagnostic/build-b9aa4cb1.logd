@@ -1,0 +1,30 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.1.1, pluggy-1.6.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /tmp/TentOfTrials-bounty-67/tools
+plugins: arize-phoenix-client-2.12.0, platformdirs-4.15.0, anyio-4.16.0, xdist-3.8.0, langsmith-0.10.2, typeguard-4.4.3, asyncio-1.4.0, cov-7.1.0, timeout-2.4.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 20 items
+
+test_config_generator.py::test_sensitive_keys_are_deduplicated PASSED    [  5%]
+test_config_generator.py::test_sensitive_keys_contain_expected_entries PASSED [ 10%]
+test_config_generator.py::test_generate_config_development_overrides PASSED [ 15%]
+test_config_generator.py::test_generate_config_production_overrides PASSED [ 20%]
+test_config_generator.py::test_generate_config_production_market_overrides PASSED [ 25%]
+test_config_generator.py::test_generate_config_staging_overrides PASSED  [ 30%]
+test_config_generator.py::test_generate_config_preserves_defaults_not_overridden PASSED [ 35%]
+test_config_generator.py::test_generate_config_overrides_param_applies_last PASSED [ 40%]
+test_config_generator.py::test_merge_config_recursive_merge PASSED       [ 45%]
+test_config_generator.py::test_merge_config_does_not_mutate_base PASSED  [ 50%]
+test_config_generator.py::test_merge_config_does_not_mutate_override PASSED [ 55%]
+test_config_generator.py::test_merge_config_scalar_override_replaces PASSED [ 60%]
+test_config_generator.py::test_merge_config_new_top_level_key PASSED     [ 65%]
+test_config_generator.py::test_merge_config_override_scalar_replaces_dict PASSED [ 70%]
+test_config_generator.py::test_mask_sensitive_redacts_database_password PASSED [ 75%]
+test_config_generator.py::test_mask_sensitive_redacts_redis_password PASSED [ 80%]
+test_config_generator.py::test_mask_sensitive_redacts_auth_jwt_secret PASSED [ 85%]
+test_config_generator.py::test_mask_sensitive_keeps_non_sensitive_visible PASSED [ 90%]
+test_config_generator.py::test_mask_sensitive_empty_dict PASSED          [ 95%]
+test_config_generator.py::test_mask_sensitive_with_prefix PASSED         [100%]
+
+============================== 20 passed in 0.12s ==============================
