@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-30T15:40:00.000000+00:00",
+  "commit": "b9aa4cb1",
+  "diagnostic_logd": "diagnostic/build-b9aa4cb1.logd",
+  "diagnostic_logd_error": null,
+  "chunked": false,
+  "chunk_size_bytes": null,
+  "password": null,
+  "decrypt_command": null,
+  "total_modules": 1,
+  "passed": 1,
+  "failed": 0,
+  "modules": [
+    {
+      "name": "config_generator_tests",
+      "status": "PASS",
+      "elapsed_seconds": 0.12,
+      "artifact": null,
+      "output": "20 passed in 0.12s"
+    }
+  ],
+  "pr_note": "Include the encrypted diagnostic logd artifact(s): diagnostic/build-b9aa4cb1.logd. The encrypted .logd is the required diagnostic content for PR review; this JSON file is metadata. Maintainers may ask you to remove these diagnostic artifacts before merging."
+}
